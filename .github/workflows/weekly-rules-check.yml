@@ -1,0 +1,32 @@
+name: Weekly Official DBS & EVA Rule Check
+
+on:
+  schedule:
+    # 每週一台灣時間 09:00 (UTC 01:00) 自動檢查公開官方權益與長榮兌換表
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-official-rules:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check official DBS & EVA Air public rules
+        run: |
+          npm run check-rules
+          npm run validate
+      - name: Commit updated status if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/status.json; then
+            git add data/status.json
+            git commit -m "chore: weekly DBS & EVA official rule check"
+            git push
+          fi

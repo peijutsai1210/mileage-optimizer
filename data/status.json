@@ -1,0 +1,13 @@
+{
+  "lastPublicRefresh": "2026-12-18T03:55:00Z",
+  "evaAwardChartStatus": "verified_unchanged_2026_12",
+  "dbsBenefitsStatus": "verified_2026_12",
+  "evaEuropeRoyalLaurelRoundTrip1P": 150000,
+  "evaEuropeRoyalLaurelRoundTrip2P": 300000,
+  "evaLongHaulFuelSurchargeUsd": 84.5,
+  "evaBookingFeeUsd": 33,
+  "dbsRenewalBonus2026": 10000,
+  "drivePdfFolderUrl": "https://drive.google.com/drive/folders/1pKgby94kteLox-M9K_mAJyxhz-Oy_D-k",
+  "drivePdfFolderId": "1pKgby94kteLox-M9K_mAJyxhz-Oy_D-k",
+  "sourceNote": "公開靜態檔僅含官方公開規定與航線研究資料；個人信用卡帳單與哩程餘額僅儲存於您的私人 Google Sheets／Supabase（RLS）與本機瀏覽器。"
+}

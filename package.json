@@ -1,0 +1,13 @@
+{
+  "name": "mileage-optimizer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mileage Optimizer — Europe for Two (Kiki OS Subsystem)",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test tests/engine.test.mjs",
+    "check-rules": "node scripts/check_public_rules.mjs",
+    "serve": "python3 -m http.server 8088"
+  }
+}

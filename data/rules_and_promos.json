@@ -1,0 +1,331 @@
+{
+  "lastChecked": "2026-12-18",
+  "usdToTwd": 32.3,
+  "gbpToTwd": 41.1,
+  "eurToTwd": 34.8,
+  "cardDefaults": {
+    "cardName": "星展飛行世界之極卡（DBS Travel World Elite Mastercard）",
+    "domesticRateTwd": 18,
+    "foreignRateTwd": 15,
+    "foreignTxFeePct": 1.5,
+    "annualFeeTwd": 24000,
+    "annualFeeWaiverSpendTwd": 10000000,
+    "renewalBonusPts": 10000,
+    "renewalMonth": 12,
+    "welcomeBonusPts": 35000,
+    "pointsExpiry": "持卡期間終身有效（停卡或掛失逾 3 個月未補發則失效）",
+    "transferRatioEva": 1.0,
+    "transferMinUnit": 6000,
+    "transferIncrement": 1000,
+    "transferFeeTwd": 0,
+    "transferBusinessDays": 5,
+    "transferDailyLimit": "每工作日限申請兌換長榮哩程 1 次（假日計入次一工作日），且限轉入正卡人本人帳戶",
+    "opportunityCashbackPct": 2.0,
+    "excludedCategories": [
+      "信用卡年費、各項銀行手續費（含國外交易手續費）與分期專案本金/利息/特店分期",
+      "查核定稅（綜所稅、房屋稅、地價稅、牌照稅、營業稅）、燃料費、罰款與政府規費",
+      "公用事業費（水／電／瓦斯／電信資費／有線電視）與各項代扣繳平台（e-bill、i繳費、醫指付）",
+      "小額支付平台（便利商店、連鎖速食等聯合信用卡中心小額支付）、全聯實業／PX Pay／全支付",
+      "停車費（路邊停車、停車場）、eTag 儲值、悠遊卡／一卡通自動加值",
+      "學雜費、醫療院所費用、境外投資平台（如 eToro）與博奕交易",
+      "歐洲地區特定實體/線下消費若未獲點數且後續退款扣點，須洽星展客服確認"
+    ],
+    "officialUrl": "https://www.dbs.com.tw/personal-zh/cards/travel_world_elite/index.html",
+    "transferOfficialUrl": "https://www.dbs.com.tw/personal-zh/cards/rewards/fly_redeem_mileage",
+    "benefitPeriod": "2026/01/01–2026/12/31（轉點適用至 2027/06/30）"
+  },
+  "evaRules": {
+    "programName": "長榮無限萬哩遊（Infinity MileageLands）",
+    "milesExpiryMonths": 36,
+    "awardTicketValidityMonths": 12,
+    "bookingWindowDays": 360,
+    "yrBookingServiceFeeUsd": 33,
+    "longHaulFuelSurchargePerSegUsd": 84.5,
+    "shortHaulFuelSurchargePerSegUsd": 32.5,
+    "longHaulNoShowFeeUsd": 170,
+    "changeRouteFeeGreenUsd": 50,
+    "onlineRefundFeeUsd": 0,
+    "offlineRefundFeeGreenUsd": 50,
+    "evaEuropeAwardChart": {
+      "economyOneWay": 50000,
+      "economyRoundTrip": 100000,
+      "premEconOneWay": 55000,
+      "premEconRoundTrip": 110000,
+      "royalLaurelOneWay": 75000,
+      "royalLaurelRoundTrip": 150000
+    },
+    "starAllianceEuropeAwardChart": {
+      "economyOneWay": 52500,
+      "economyRoundTrip": 105000,
+      "businessOneWay": 90000,
+      "businessRoundTrip": 180000,
+      "firstOneWay": 122500,
+      "firstRoundTrip": 245000
+    },
+    "evaEuropeUpgradeOneWay": {
+      "premEconClassicLT_to_RL": 35000,
+      "premEconUpK_to_RL": 31500,
+      "econClassicQHM_to_RL_3class": 60000,
+      "econUpBY_to_RL_3class": 50000,
+      "econClassicQHM_to_RL_2class": 45000,
+      "econUpBY_to_RL_2class": 35000,
+      "econClassicQHM_to_PE": 25000,
+      "econUpBY_to_PE": 18500
+    },
+    "coupleAccountRules": [
+      {
+        "title": "受贈哩程不可與自有哩程合併使用（鐵律）",
+        "severity": "critical",
+        "detail": "透過受讓人機制轉讓的哩程，不能與受讓人原本自有的哩程、第三人轉讓的哩程或共享帳戶哩程合併開立同一張機票。必須「單一來源足額」才能開票（例如 150,000 哩來回或 75,000 哩單程）。"
+      },
+      {
+        "title": "2026/12/08 新制「長榮共享帳戶」不收星展轉入哩程！",
+        "severity": "critical",
+        "detail": "長榮於 2026/12/08 推出共享帳戶（最多 6 人合併），但僅限搭機累積與「長榮聯名卡（國泰世華／美國運通）」轉入之哩程；星展飛行積金屬於非聯名卡銀行點數轉換，無法轉入共享帳戶！"
+      },
+      {
+        "title": "正卡人集中轉入＋受讓人整筆轉讓（最佳解法）",
+        "severity": "tip",
+        "detail": "因星展正附卡（2635＋7426）飛行積金皆自動集中於正卡（珮茹）帳戶，建議統一轉入珮茹長榮帳戶達 300,000 哩後，先提前於官網完成手機簡訊驗證並登記先生為受讓人（線上 24 小時生效、線上轉讓免費；臨櫃綠卡每筆扣 3,000 哩），再一次將完整 150,000 哩轉讓給先生，或以各自帳戶開單程票（每段須單一來源足額 75,000 哩）。"
+      },
+      {
+        "title": "星展每工作日限轉 1 次＆轉出後 36 個月到期",
+        "severity": "warning",
+        "detail": "飛行積金在星展端「持卡終身有效」，一旦轉入長榮便開始倒數 36 個月效期且不可退回！建議平時保留在星展帳戶，待確認目標出發日與機位規劃前 2–3 週再批次轉入（大額分批需注意每工作日僅限申請 1 次、每次約 5 個工作天入帳）。"
+      }
+    ],
+    "airlineBookingWindows": [
+      {
+        "airline": "長榮航空 EVA Air（自營）",
+        "code": "BR",
+        "days": 360,
+        "note": "長榮本家會員最早可於出發前 360 天搜尋與預訂，長程商務艙放位優於外家夥伴"
+      },
+      {
+        "airline": "全日空 ANA（星盟）",
+        "code": "NH",
+        "days": 355,
+        "note": "出發前 355 天開放，TPE-HND/NRT-EUR 轉機商務/頭等備案"
+      },
+      {
+        "airline": "新加坡航空 Singapore Airlines（星盟）",
+        "code": "SQ",
+        "days": 355,
+        "note": "出發前 355 天開放；Suites/頭等艙不可用長榮哩程兌換"
+      },
+      {
+        "airline": "土耳其航空 Turkish Airlines（星盟）",
+        "code": "TK",
+        "days": 355,
+        "note": "出發前約 355 天開放，TPE-IST-歐洲航點多但燃油稅較高"
+      },
+      {
+        "airline": "瑞士航空 SWISS（星盟）",
+        "code": "LX",
+        "days": 300,
+        "note": "對夥伴約 300 天前開放商務艙；頭等艙明文禁止以長榮哩程兌換"
+      },
+      {
+        "airline": "漢莎航空 Lufthansa（星盟夥伴）",
+        "code": "LH",
+        "days": 85,
+        "note": "對夥伴長程商務艙多於出發前 ~85 天釋出；真正頭等艙 (O 艙) 僅約出發前 14–30 天釋出！"
+      }
+    ],
+    "officialUrls": {
+      "evaAwardChart": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/",
+      "starAllianceChart": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/star-alliance/",
+      "upgradeChart": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/upgrade-award/eva-uni-air/",
+      "transferRules": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/transfer-return-miles/",
+      "poolingRules": "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/",
+      "awardSeatSearch": "https://booking.evaair.com/flyeva/eva/b2c/plan-your-journey/award-upgrade-availability/login.aspx?lang=zh-tw",
+      "fuelSurcharge": "https://www.evaair.com/zh-tw/customer-services/fuel-surcharge/"
+    }
+  },
+  "promotions": [
+    {
+      "id": "PROMO-DBS-RENEW-2026",
+      "title": "星展飛行世界之極卡 2026 年度續卡禮 10,000 點飛行積金",
+      "region": "TW_DBS",
+      "eligibleForUser": true,
+      "eligibilityReason": "您持有星展飛行世界之極卡正卡（2026/12/08 帳單已入帳第 2 年年費 NT$24,000），符合持卡第 2 年以上續卡資格！",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "bonusType": "固定續卡贈點",
+      "bonusRatePct": 0,
+      "fixedBonusMiles": 10000,
+      "applicableCard": "星展飛行世界之極卡正卡（持卡第 2 年含以上）",
+      "threshold": "持續續卡、繳納全額年費 NT$24,000 且持卡滿一年",
+      "feeTwd": 0,
+      "capMiles": 10000,
+      "includeInForecastDefault": true,
+      "notes": "依官網條款：最快於活動期間結束後第 4 個月起檢核，確認符合後最快 1 個月起陸續入帳（預計 2027 Q2 入帳，請留意帳單）。",
+      "sourceName": "星展銀行（台灣）官網",
+      "sourceUrl": "https://www.dbs.com.tw/personal-zh/cards/travel_world_elite/index.html",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "PROMO-DBS-EVA-1TO1",
+      "title": "星展飛行積金 1:1 免手續費兌換長榮無限萬哩遊（常態專案延續）",
+      "region": "TW_DBS",
+      "eligibleForUser": true,
+      "eligibilityReason": "星展飛行世界之極卡正卡持卡人適用，適用期間延長至 2027/06/30。",
+      "startDate": "2026-01-01",
+      "endDate": "2027-06-30",
+      "bonusType": "常態 1:1 免手續費轉換（無額外加碼）",
+      "bonusRatePct": 0,
+      "fixedBonusMiles": 0,
+      "applicableCard": "星展飛行世界之極卡／飛行世界商務卡／飛行鈦金卡",
+      "threshold": "單筆最低 6,000 點，以 1,000 點為倍數；每工作日限申請 1 次",
+      "feeTwd": 0,
+      "capMiles": null,
+      "includeInForecastDefault": false,
+      "notes": "2026 年截至 12 月，台灣星展尚未推出飛行積金轉長榮額外加碼活動（如過去曾出現之 10%–20% 限時加碼），系統每日監控星展官網公告。",
+      "sourceName": "星展銀行（台灣）飛行積金兌換哩程",
+      "sourceUrl": "https://www.dbs.com.tw/personal-zh/cards/rewards/fly_redeem_mileage",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "PROMO-EVA-POOLING-2026",
+      "title": "長榮航空「長榮共享帳戶」上線（重要資格提醒）",
+      "region": "TW_EVA",
+      "eligibleForUser": false,
+      "eligibilityReason": "⚠️ 僅接受搭機與國泰世華／美國運通長榮聯名卡哩程，星展銀行點數轉入「不符合」轉入共享帳戶資格！",
+      "startDate": "2026-12-08",
+      "endDate": "長期制度",
+      "bonusType": "制度更新（非點數加碼）",
+      "bonusRatePct": 0,
+      "fixedBonusMiles": 0,
+      "applicableCard": "長榮無限萬哩遊會員（僅限搭機＆長榮聯名卡哩程）",
+      "threshold": "主會員須完成手機驗證，最多 6 人",
+      "feeTwd": 0,
+      "capMiles": null,
+      "includeInForecastDefault": false,
+      "notes": "不應納入星展積金合併預測！夫妻使用星展積金仍應由正卡人集中轉入長榮後透過「受讓人整筆轉讓」處理。",
+      "sourceName": "長榮航空官網・共享帳戶規則與條款",
+      "sourceUrl": "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "PROMO-EVA-BUY-MILES-2026",
+      "title": "長榮無限萬哩遊官方買哩促銷（最高加贈 50%，歷史參考）",
+      "region": "TW_EVA",
+      "eligibleForUser": true,
+      "eligibilityReason": "所有長榮會員皆可參與（但屬付費購買，系統預設不納入預測，且單次兌換購買哩程上限為 50%）。",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30",
+      "bonusType": "官方買哩加贈（需額外付費，非推薦常態）",
+      "bonusRatePct": 50,
+      "fixedBonusMiles": 0,
+      "applicableCard": "長榮無限萬哩遊會員（透過 Points.com 結帳）",
+      "threshold": "買 50,000 哩以上贈 50%（折合每哩約 NT$0.86，原價 USD 40 / 1,000 哩）",
+      "feeTwd": 0,
+      "capMiles": 150000,
+      "includeInForecastDefault": false,
+      "notes": "僅在臨門一腳差 1–2 萬哩且已鎖定雙人皇璽桂冠艙機位時才考慮評估，平時不建議為了湊哩程花錢買哩。",
+      "sourceName": "長榮航空官網・購買哩程",
+      "sourceUrl": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/purchase-miles/",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "PROMO-OVERSEAS-CITI-US",
+      "title": "【海外卡－不適用】美國 Citi ThankYou Points 轉點長榮（1:1 / 不定期加碼）",
+      "region": "OVERSEAS_EXCLUDED",
+      "eligibleForUser": false,
+      "eligibilityReason": "❌ 限美國 Citi Strata Premier / Elite 持卡人，台灣星展卡不適用！嚴格排除於預測模型外。",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "bonusType": "海外信用卡轉點（已隔離）",
+      "bonusRatePct": 0,
+      "fixedBonusMiles": 0,
+      "applicableCard": "US Citi Strata Premier / Elite（非台灣卡）",
+      "threshold": "限美國核發卡片",
+      "feeTwd": 0,
+      "capMiles": null,
+      "includeInForecastDefault": false,
+      "notes": "為符合規則第 11 條，海外信用卡優惠與台灣星展卡嚴格分區顯示，絕不誤計入您的個人達標預測。",
+      "sourceName": "Citi ThankYou Rewards (US)",
+      "sourceUrl": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/earning-mileage/award-miles-from-other-partners/credit-card/",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "PROMO-OVERSEAS-DBS-SG",
+      "title": "【海外卡－不適用】新加坡 DBS Points 轉點促銷活動",
+      "region": "OVERSEAS_EXCLUDED",
+      "eligibleForUser": false,
+      "eligibilityReason": "❌ 限新加坡星展銀行發卡（DBS Altitude / Vantage），台灣星展飛行積金不適用！嚴格排除於預測外。",
+      "startDate": "2026-06-01",
+      "endDate": "2026-12-31",
+      "bonusType": "海外星展活動（已隔離）",
+      "bonusRatePct": 15,
+      "fixedBonusMiles": 0,
+      "applicableCard": "Singapore DBS Altitude / Vantage（非台灣卡）",
+      "threshold": "限新加坡 DBS 帳戶",
+      "feeTwd": 0,
+      "capMiles": null,
+      "includeInForecastDefault": false,
+      "notes": "雖同為 DBS 集團，台灣與新加坡點數系統與轉點加碼完全獨立，絕不混入台灣卡預測。",
+      "sourceName": "DBS Singapore (Reference Only)",
+      "sourceUrl": "https://www.dbs.com.tw/personal-zh/cards/rewards/fly_redeem_mileage",
+      "lastChecked": "2026-12-18"
+    }
+  ],
+  "ruleHistory": [
+    {
+      "date": "2026-12-08",
+      "entity": "長榮航空",
+      "category": "帳戶規則",
+      "change": "推出「長榮共享帳戶 (EVA Mileage Pooling)」，惟明定僅限搭機與長榮聯名卡哩程轉入，星展等銀行點數不適用。",
+      "impact": "中性／須避坑",
+      "sourceUrl": "https://www.evaair.com/zh-tw/infinity-mileagelands/eva-mileage-pooling/eva-mileage-pooling-terms-and-conditions/"
+    },
+    {
+      "date": "2026-12-07",
+      "entity": "長榮航空",
+      "category": "燃油附加費 YQ",
+      "change": "台灣出發長程線燃油附加費自每航段 USD 104.0 調降至 USD 84.5（雙人來回直接省約 NT$2,520）。",
+      "impact": "利多（現金稅費下降）",
+      "sourceUrl": "https://www.evaair.com/zh-tw/customer-services/fuel-surcharge/"
+    },
+    {
+      "date": "2026-08-01",
+      "entity": "長榮航空",
+      "category": "訂位服務費 YR",
+      "change": "酬賓機票訂位服務費自 USD 28 調漲至 USD 33／張（2026/02 前原為 USD 25）。",
+      "impact": "微幅增加現金成本",
+      "sourceUrl": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/"
+    },
+    {
+      "date": "2026-04-01",
+      "entity": "英國政府 HMRC",
+      "category": "機場離境稅 APD",
+      "change": "英國 Band C（>5,500 英里，含倫敦→台北）商務艙離境稅 APD 調漲至 £253／人（雙人逾 NT$20,800）。",
+      "impact": "重大（建議避開 LHR 回程）",
+      "sourceUrl": "https://www.gov.uk/guidance/rates-and-allowances-for-air-passenger-duty"
+    },
+    {
+      "date": "2026-03-01",
+      "entity": "長榮航空",
+      "category": "未登機費",
+      "change": "長程線酬賓機票未登機費自 USD 150 調漲至 USD 170。",
+      "impact": "須留意改退票時限",
+      "sourceUrl": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/eva-uni-air/"
+    },
+    {
+      "date": "2026-01-01",
+      "entity": "星展銀行（台灣）",
+      "category": "信用卡年度權益",
+      "change": "星展飛行世界之極卡維持國內 NT$18／海外 NT$15 = 1 點、飛行積金持卡終身有效；2026 年度續卡禮公告為 10,000 點（早年曾為 24,000 點）。",
+      "impact": "須依 10,000 點更新預測",
+      "sourceUrl": "https://www.dbs.com.tw/personal-zh/cards/travel_world_elite/index.html"
+    },
+    {
+      "date": "2025-09-01",
+      "entity": "長榮航空",
+      "category": "星空聯盟兌換規則",
+      "change": "星盟酬賓機票實施三項新規：最遠距離為折返點、轉機點不得與啟始/目的地/折返點同城（TPE/TSA 視為同城）、禁止跨區繞飛。",
+      "impact": "星盟外站票限制收緊",
+      "sourceUrl": "https://www.evaair.com/zh-tw/infinity-mileagelands/mileage-award-program/mileage-redemption/award-ticket/star-alliance/"
+    }
+  ]
+}

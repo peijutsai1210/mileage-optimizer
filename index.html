@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mileage Optimizer — Europe for Two｜Kiki OS 里程與歐洲商務艙決策系統</title>
+  <meta name="description" content="Kiki OS 個人信用卡里程管理、星展飛行世界之極卡帳單解析、長榮航空歐洲雙人皇璽桂冠艙兌換研究與旅行目標逆推模擬系統。" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%2317483C'/%3E%3Cpath d='M9 22l18-8-7 13-2-5-9 0z' fill='%23C4A77D'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <!-- PDF.js for 100% browser-local decryption of password-protected DBS statements (never uploaded) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <aside id="sidebar" class="sidebar" aria-label="主導覽選單">
+      <div class="sidebar-brand">
+        <a id="kiki-back-link" class="kiki-back-link" href="https://peijutsai1210.github.io/life-blueprint/" target="_blank" rel="noopener">
+          ← 返回 Kiki OS
+        </a>
+        <div class="brand-eyebrow">Kiki OS · Private Aviation Desk</div>
+        <h1 class="brand-title">Mileage Optimizer</h1>
+        <div class="brand-sub">Europe for Two · Royal Laurel</div>
+      </div>
+
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div id="sidebar-sync-pill" class="sync-pill"></div>
+        <div style="font-size:11px;opacity:.7;line-height:1.45">
+          私人帳單僅存於您的 Google Sheets／Supabase（RLS）與本機瀏覽器，絕不公開。
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="btn-mobile-menu" type="button" class="mobile-menu-btn" aria-label="開啟導覽選單">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div class="topbar-title-wrap">
+            <div id="topbar-crumb" class="topbar-crumb">KIKI OS · DASHBOARD</div>
+            <div id="topbar-title" class="topbar-page-title">Dashboard｜旅行目標</div>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" class="btn btn-outline btn-sm" data-action="nav" data-view="statements">匯入／解鎖 PDF</button>
+          <button type="button" class="btn btn-primary btn-sm" data-action="sync-now">立即同步</button>
+        </div>
+      </header>
+
+      <main id="page-content" class="page-content" role="main"></main>
+    </div>
+  </div>
+
+  <input id="global-restore-input" type="file" accept=".json,application/json" style="display:none" />
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
